@@ -1,0 +1,14 @@
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\bin\Debug\net8.0\projeto-hospedagem-C.exe
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\bin\Debug\net8.0\projeto-hospedagem-C.deps.json
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\bin\Debug\net8.0\projeto-hospedagem-C.runtimeconfig.json
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\bin\Debug\net8.0\projeto-hospedagem-C.dll
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\bin\Debug\net8.0\projeto-hospedagem-C.pdb
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.AssemblyInfoInputs.cache
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.AssemblyInfo.cs
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.csproj.CoreCompileInputs.cache
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.dll
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\refint\projeto-hospedagem-C.dll
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.pdb
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\projeto-hospedagem-C.genruntimeconfig.cache
+C:\Users\João Guilherme\Documents\DIO - BootCamp XP Inc Full Stack Developer\Desafio-Projeto\projeto-hospedagem-C\obj\Debug\net8.0\ref\projeto-hospedagem-C.dll
